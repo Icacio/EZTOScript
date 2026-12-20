@@ -1,8 +1,0 @@
-<component name="ArtifactManager">
-  <artifact type="jar" name="CDAGetter:jar">
-    <output-path>$USER_HOME$/AppData/Roaming/EZTOScript/mods</output-path>
-    <root id="archive" name="CDAGetter.jar">
-      <element id="module-output" name="CDAGetter" />
-    </root>
-  </artifact>
-</component>

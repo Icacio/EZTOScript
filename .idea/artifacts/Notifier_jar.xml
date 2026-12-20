@@ -1,8 +1,0 @@
-<component name="ArtifactManager">
-  <artifact type="jar" name="Notifier:jar">
-    <output-path>$USER_HOME$/AppData/Roaming/EZTOScript/mods</output-path>
-    <root id="archive" name="Notifier.jar">
-      <element id="module-output" name="PyProvider" />
-    </root>
-  </artifact>
-</component>
