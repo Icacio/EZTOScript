@@ -52,7 +52,6 @@ abstract class Conexion {
         }
     }
     public String readLine() {
-        System.out.println("bucle");
         try {
             return in.readLine();
         } catch (IOException e) {

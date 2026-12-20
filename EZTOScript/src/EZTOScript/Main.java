@@ -28,7 +28,7 @@ public class Main extends WindowAdapter {
     static boolean osWindows = System.getProperty("os.name").toLowerCase().contains("win");
     final static Path roaming = Paths.get(osWindows?
             System.getenv("APPDATA"):System.getProperty("user.home"),"EZTOScript");
-    static String wc = (osWindows)?"C:\\Program Files\\wc3270\\wc3270.exe":roaming.toString()+"/bin/c3270";
+    static String wc = (osWindows)?"C:\\Program Files\\wc3270\\wc3270.exe":roaming+"/bin/c3270";
     static String folderpath = (osWindows)?"C:\\WC3270\\wc3270":roaming.toString();
     final static String ADOPT_WINDOW = "--noAdoptWindow";
     static URLClassLoader runningloader;
